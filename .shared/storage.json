@@ -1,0 +1,9 @@
+{
+  "id": "Tools/motor-web",
+  "repositoriesRoot": "../..",
+  "projects": {
+    ".": {
+      "outputs": []
+    }
+  }
+}

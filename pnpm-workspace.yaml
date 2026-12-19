@@ -1,0 +1,19 @@
+packages:
+  - "."
+
+allowBuilds:
+  "@prisma/client": true
+  "@prisma/engines": true
+  "prisma": true
+  "esbuild": true
+  "sharp": true
+  "@swc/core": true
+  "unrs-resolver": true
+  "@parcel/watcher": true
+  "better-sqlite3": true
+  "puppeteer": true
+
+storeDir: ../../.pnpm-store
+enablePrePostScripts: true
+pmOnFail: warn
+linkWorkspacePackages: true

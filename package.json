@@ -39,7 +39,10 @@
     "docs/descoberta-publica.md"
   ],
   "scripts": {
-    "test": "node --test tests-js/*.test.mjs"
+    "test": "node --test tests-js/*.test.mjs",
+    "deps:shared": "npx --yes pnpm@11.11.0 install",
+    "storage:prepare": "node .shared/build-storage.mjs prepare \".\"",
+    "storage:info": "node .shared/build-storage.mjs info \".\""
   },
   "dependencies": {
     "@mixmark-io/domino": "2.2.0",
